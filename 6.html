@@ -1,0 +1,27 @@
+1. first create folder in desktop
+2. open vs code
+3. select creted folder
+4. open new terminal than 
+
+5. npm init -y
+6. npm init wdio
+7. After all go to test under that  js file rename it google.js
+
+
+than paste code
+
+describe('XPath Locator Test', () => { 
+ it('should locate element using XPath', async () => { 
+ await browser.url('https://www.website.com/sign-in/?source=SC&country=IN'); 
+ const username = await $('//input[@id="mitmysore"]'); 
+ await username.setValue('MITM MYSORE'); 
+ const password = await $('//input[@id="mit@123"]'); 
+ await password.setValue('Mitmys@123'); 
+ const loginBtn = await $('//button[text()="signin-submit2"]'); 
+ await loginBtn.click(); 
+ }); 
+});
+
+
+
+8. npm run wdio 

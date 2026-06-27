@@ -1,0 +1,22 @@
+1.first create folder in desktop
+2.open vs code
+3.select creted folder
+4.open new terminal than 
+
+
+5. npm init -y
+6. npm install @wdio/cli --save-dev 
+7. npx wdio config 
+
+8. specs ali new file create google.js  antha amel code paste madbkeu
+
+
+describe('Google Search Test', () => { 
+it('should open google and verify title', async () => {
+ await browser.url('https://www.google.com'); 
+ const title = await browser.getTitle();
+ console.log("Page Title is: " + title);
+ });
+ }); 
+
+9.  npx wdio run wdio.conf.js 

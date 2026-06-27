@@ -1,0 +1,37 @@
+first github go and fork the project
+
+
+git clone "http....
+cd denol
+git init
+echo "hello" >file.txt
+git add .
+git commit -m "initial messages"
+git branch conflict1
+git branch conflict2
+git branch
+git commit -m "initial messages"
+git checkout conflict1
+echo "branch1 content" >file.txt
+git add .
+git commit -m "updated by branch1"
+git checkout conflict2
+echo "branch2 content" >file.txt
+git add .
+git commit -m "updated by branch2"
+git checkout main
+git merge conflict1
+git merge conflict2
+git add file.txt
+git commit -n "resolved merge conflict"
+git status
+git branch
+git log --oneline --graph --all
+git checkout main
+git checkout conflict1
+git rebase main
+git log --oneline --graph --all
+git checkout conflict2
+git rebase main
+git log --oneline --graph --all
+git branch

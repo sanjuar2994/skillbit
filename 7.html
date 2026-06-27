@@ -1,0 +1,71 @@
+mkdir maven2
+cd maven2
+type nul > pom.xml
+mkdir src\main\java
+type nul > src\main\java\app.java
+tree /f
+
+next dessktop refress maven2 alii src main java app.java hogbeku
+
+package com.example;
+
+public class App {
+    public static void main(String[] args) {
+        System.out.println("Hello Maven!");
+    }
+}
+
+again deskton pom.xml
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>MyProject</artifactId>
+    <version>1.0</version>
+
+</project>
+
+mvn compile
+mvn test
+mvn package
+mvn install
+mvn clean package
+git init
+git add .
+git commit -m "updated"
+
+
+
+git hub hogi
+new repo
+maven2
+create repo
+git remote add origin
+
+paste in cmd
+git push -u origin main
+
+amel github repo refress madbeku files erutte amel url cpoy madbeku
+next jenkins open
+
+new item
+maven2
+maven project select madbeku
+click ok
+scm ali git and cpy url
+branch spec ali */main
+triggers ali build perod * * * * *
+environm ali add item select madbeku
+goals and compile ali clean compile
+save
+build now
+
+
+
+
+
